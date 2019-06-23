@@ -37,5 +37,7 @@ https://naver.github.io/searchad-apidoc/#/tags/RelKwdStat
 
 ### 2. Keyword Set Generation
 #### 2.1. Google Ads Keyword Planner
-- Public API 제공 O : https://developers.google.com/adwords/api/docs/guides/targeting-idea-service
+- Google 및 검색파트너 기반, 연관 키워드 제공 서비스
 - Seed 키워드 기반, 위치/언어/검색 네트워크 (Google, 검색 파트너)/기간/필터 등 설정에 따라 연관 키워드 조회
+- Public API 제공 O : https://developers.google.com/adwords/api/docs/guides/targeting-idea-service
+- 키워드 관련, 월간 평균 검색량/경쟁정도/입찰가 정보 제공
