@@ -15,7 +15,6 @@ https://naver.github.io/searchad-apidoc/#/tags/RelKwdStat
 - Naver 광고관리시스템 키워드 도구 : Seed 키워드 기반, 연관 키워드 및 실적 제공
 - 한 번의 query 에서 최대 5개의 단어 가능
 - 최근 한 달간 절대적 검색량 PC/MO 구분하여 제공
-- 최근 한달간 검색수 외에, 클릭수, 클릭율, 경쟁 정도 등 제공 (키워드 집합 구성에 활용 가능)
 
 ### 3. Keyword Set Generation
 #### 3.1. Naver 연관 키워드 기반 확장
@@ -30,6 +29,7 @@ https://naver.github.io/searchad-apidoc/#/tags/RelKwdStat
 - Seed 키워드 기반, 광고주 웹사이트/업종/시즌 월/시즌 테마 설정에 따라 연관 키워드 조회
 - Public API 제공 O : http://naver.github.io/searchad-apidoc/#/tags/RelKwdStat
 - 특정 검색어는 연관 키워드가 안나오는 경우도 있음
+- 최근 한달간 검색수 외에, 클릭수, 클릭율, 경쟁 정도 등 제공
 
 # Google
 
