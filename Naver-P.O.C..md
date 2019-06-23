@@ -11,19 +11,21 @@
 
 ## 2. Data
 
-### 2.1. Naver 검색어 트렌드 : 일 단위 검색어별 상대적 검색량
-https://developers.naver.com/docs/datalab/search/
-- Query limitation : 일 1,000회
-- 일별 데이터는 익일 8~10시간 후 결과에 반영
-- 그래프는 네이버에서 해당검색어가 검색 및 클릭된 횟수를 일별/주별/월별 각각 합산하여 조회기간 내 최대 검색량을 100으로 표현하여 상대적인 변화를 나타냄
-- 2016년 1월 이후 조회 가능
-- 한 번의 query 에서 최대 5개의 단어 트렌드 조회 가능
-- 타겟 분류 가능 : PC/Mo, M/F, Age(11 bins). 추후 타겟별 추이로 세분화 검토
+### 2.1. Data Source
+[Data Source](https://github.com/namdori61/FVID-sa/wiki/Data-Source)
 
-### 2.2.Naver 광고관리시스템 : 월 단위 검색어별 절대적 검색량
-https://naver.github.io/searchad-apidoc/#/tags/RelKwdStat
+### 2.2. Feasibility Check
+#### Query limitation
+- 일 1,000회
+- 한도 이상 필요시, 제휴 신청해야 함
+- https://developers.naver.com/apps/#/cooperation
 
-## 3. Keyword Set Generation
-- Naver 연관 키워드 기반 확장
-- 일정 Thresholds 이상만 취급 (분포 기반?)
-- 평균 비딩가 기반 Threshold 설정? (가설 : 비딩가 높을수록 매출 연관성 높음)
+1. 제휴 신청이 필요한 경우 : 제휴 신청 대상 API는 일 쿼리 사용량 제한이 있는 API들에 대해 신청가능하며, 그 외에 API 활용 관련해서 사업적으로 파트너십을 희망하실 경우는 네이버 제휴제안으로 문의 부탁드립니다. 애플리케이션에 적용한 네이버 오픈 API의 일 기준 쿼리량이 한도 초과 또는 초과 예상될 경우에만 신청해주세요.
+
+2. 제휴 신청 반려 사유
+- 실제 서비스에 반영된 API 사용량이 일 허용량 한도 이내인 경우
+- API를 테스트 또는 학습의 목적으로 사용하는 경우
+- 애플리케이션 정보에 기재된 API 사용처가 실제 서비스와 일치하지 않는 경우
+- API 용도가 실제 서비스와 다르거나 약관상 허용하지 않는 목적으로 사용하는 경우
+- API 결과 데이터의 추출 및 저장 목적
+- BI 가이드 미준수
