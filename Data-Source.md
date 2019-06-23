@@ -13,6 +13,11 @@ https://developers.naver.com/docs/datalab/search/
 https://naver.github.io/searchad-apidoc/#/tags/RelKwdStat
 
 ### 3. Keyword Set Generation
-- Naver 연관 키워드 기반 확장
-- 일정 Thresholds 이상만 취급 (분포 기반?)
-- 평균 비딩가 기반 Threshold 설정? (가설 : 비딩가 높을수록 매출 연관성 높음)
+#### 3.1. Naver 연관 키워드 기반 확장
+- 크롤링 필요 (몇 단계 까지?)
+- 검색량 Thresholds 이상 (가설 : 전환율(CVR)이 유사하다면, 검색량이 높을 수록 매출 기여도가 큼)
+- 평균 비딩가 Threshold 이상 (가설 : 비딩가 높을수록 매출 연관성 높음)
+
+#### 3.2. Naver 광고관리시스템 키워드 도구
+
+
