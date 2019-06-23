@@ -2,7 +2,8 @@
 
 ### 1. Naver 검색어 트렌드 : 일 단위 검색어별 상대적 검색량
 https://developers.naver.com/docs/datalab/search/
-- Query limitation : 일 1,000회
+- Query limitation : 일 1,000회 (계정 내의 클라이언트 당, 한 계정당 최대 클라이언트 수는 추가 확인 필요)
+- 네이버 오픈API의 하루 사용량은 0시~1시에 초기화
 - 일별 데이터는 익일 8~10시간 후 결과에 반영
 - 그래프는 네이버에서 해당검색어가 검색 및 클릭된 횟수를 일별/주별/월별 각각 합산하여 조회기간 내 최대 검색량을 100으로 표현하여 상대적인 변화를 나타냄
 - 2016년 1월 이후 조회 가능
@@ -14,10 +15,23 @@ https://naver.github.io/searchad-apidoc/#/tags/RelKwdStat
 
 ### 3. Keyword Set Generation
 #### 3.1. Naver 연관 키워드 기반 확장
+- 연관검색어란? 이용자의 검색 추이도와 검색 이용 행태, 연관도 등을 시스템이 자동으로 분석하여 제공하는 서비스
+- https://help.naver.com/support/contents/contents.help?serviceNo=605&categoryNo=1997
+- Public API 제공 X
 - 크롤링 필요 (몇 단계 까지?)
 - 검색량 Thresholds 이상 (가설 : 전환율(CVR)이 유사하다면, 검색량이 높을 수록 매출 기여도가 큼)
 - 평균 비딩가 Threshold 이상 (가설 : 비딩가 높을수록 매출 연관성 높음)
 
 #### 3.2. Naver 광고관리시스템 키워드 도구
+- Public API 제공 O : http://naver.github.io/searchad-apidoc/#/tags/RelKwdStat
+- Seed 키워드 기반, 광고주 웹사이트/업종/시즌 월/시즌 테마 설정에 따라 연관 키워드 조회
+- 광고주의 웹사이트 및 기존 운영 키워드를 기반으로 조회되므로, 활용 불가능
 
+# Google
 
+### 1. Google Trend
+
+### 2. Keyword Set Generation
+#### 2.1. Google Ads Keyword Planner
+- Public API 제공 O : https://developers.google.com/adwords/api/docs/guides/targeting-idea-service
+- Seed 키워드 기반, 위치/언어/검색 네트워크 (Google, 검색 파트너)/기간/필터 등 설정에 따라 연관 키워드 조회
