@@ -38,6 +38,8 @@
 
 4. 잔재미 코딩: https://www.fun-coding.org/daveblog.html
 
+5. 웹 스크래핑하면서 차단 방지하는 방법: https://advenoh.tistory.com/3
+
 ## Domain
 
 1. Naver, Daum 연관 검색어 원리: http://www.ezmeta.co.kr/page/?p=4084
