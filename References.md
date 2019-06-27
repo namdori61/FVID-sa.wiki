@@ -20,13 +20,13 @@
 
 ### Blog
 
-1. https://seekingalpha.com/article/4191521-using-google-trends-predict-stocks
+1. Using Google Trends To Predict Stocks: https://seekingalpha.com/article/4191521-using-google-trends-predict-stocks
 
-2. https://medium.com/datadriveninvestor/using-google-trends-as-an-investing-tool-bd66d27d6c38
+2. Using Google Trends as an Investing Tool: https://medium.com/datadriveninvestor/using-google-trends-as-an-investing-tool-bd66d27d6c38
 
 ## Data Source
 
-1. https://developers.naver.com/docs/datalab/search/
+1. Naver Ad Api: https://developers.naver.com/docs/datalab/search/
 
 ## Crawler
 
