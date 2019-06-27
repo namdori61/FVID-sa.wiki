@@ -2,6 +2,8 @@
 
 [POC](https://github.com/namdori61/FVID-sa/wiki/Naver-P.O.C.)
 
+[Infra](https://github.com/namdori61/FVID-sa/wiki/Infra)
+
 [Data](https://github.com/namdori61/FVID-sa/wiki/Data)
 1. [Data Source](https://github.com/namdori61/FVID-sa/wiki/Data-Source)
 
