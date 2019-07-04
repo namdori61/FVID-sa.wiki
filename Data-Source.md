@@ -25,7 +25,9 @@ https://naver.github.io/searchad-apidoc/#/tags/RelKwdStat
 - 검색량 Thresholds 이상 (가설 : 전환율(CVR)이 유사하다면, 검색량이 높을 수록 매출 기여도가 큼)
 - 평균 비딩가 Threshold 이상 (가설 : 비딩가 높을수록 매출 연관성 높음)
 
-#### 3.2. Naver 광고관리시스템 키워드 도구
+#### 3.2. Naver 자동완성 검색어
+
+#### 3.3. Naver 광고관리시스템 키워드 도구
 - Seed 키워드 기반, 광고주 웹사이트/업종/시즌 월/시즌 테마 설정에 따라 연관 키워드 조회
 - Public API 제공 O : http://naver.github.io/searchad-apidoc/#/tags/RelKwdStat
 - 특정 검색어는 연관 키워드가 안나오는 경우도 있음
