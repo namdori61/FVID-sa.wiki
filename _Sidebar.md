@@ -6,6 +6,7 @@
 
 [Data](https://github.com/namdori61/FVID-sa/wiki/Data)
 1. [Data Source](https://github.com/namdori61/FVID-sa/wiki/Data-Source)
+2. [Schema](https://github.com/namdori61/FVID-sa/wiki/Schema)
 
 [Meeting](https://github.com/namdori61/FVID-sa/wiki/Meeting)
 
