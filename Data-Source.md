@@ -25,7 +25,11 @@ https://naver.github.io/searchad-apidoc/#/tags/RelKwdStat
 - 검색량 Thresholds 이상 (가설 : 전환율(CVR)이 유사하다면, 검색량이 높을 수록 매출 기여도가 큼)
 - 평균 비딩가 Threshold 이상 (가설 : 비딩가 높을수록 매출 연관성 높음)
 
-#### 3.2. Naver 자동완성 검색어
+#### 3.2. Naver 컨텍스트 자동완성 검색어
+- 컨텍스트 자동완성 검색어란? ‘컨텍스트 자동완성’은 빅 데이터 분석기술로 시간대별/연령별/남녀별 사용자 그룹의 관심사를 분석하여 로그인 사용자와 같은 또래의 사용자 그룹, 관심사 그룹에 맞춰 제공됩니다. 로그인 하지 않은 사용자에게는 전 세대 공통의 일반 자동완성이 노출됩니다.
+- https://help.naver.com/support/contents/contents.help?serviceNo=606&categoryNo=16658
+- Public API 제공 X
+- 크롤링 필요
 
 #### 3.3. Naver 광고관리시스템 키워드 도구
 - Seed 키워드 기반, 광고주 웹사이트/업종/시즌 월/시즌 테마 설정에 따라 연관 키워드 조회
