@@ -1,9 +1,8 @@
 ## Server
+GCP (Google Cloud Platform) Compute Engine - g1-small (1 vCPU, 1.7 GB memory)
 
 ## Database
-
-### Postgresql
+GCP (Google Cloud Platform) SQL - PostgreSQL 9.6
 
 ## Language
-
-### Python (Ver.)
+Python (Ver. 3.7.2.)
