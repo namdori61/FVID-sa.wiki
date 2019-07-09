@@ -16,7 +16,9 @@
 
 7. (10) Kim, M., & Koo, P. (2013). A Study on Big Data Based Investment Strategy Using Internet Search Trends. Journal of the Korean Operations Research and Management Science Society, 38(4), 53-63. http://www.koreascience.or.kr/article/JAKO201301671904367.page
 
-8. (1) Jeon, S., Chung, Y., & Lee, D. (2016). The Relationship between Internet Search Volumes and Stock Price Changes: An Empirical Study on KOSDAQ Market. Journal of Intelligence and Information Systems, 22(2), 81-96. http://www.koreascience.or.kr/article/JAKO201620853199860.page
+8. (7) Koo, P., & Kim, M. (2015). A Study on the Relationship between Internet Search Trends and Company’s Stock Price and Trading Volume. Journal of Society for e-Business Studies, 20(2).
+
+9. (1) Jeon, S., Chung, Y., & Lee, D. (2016). The Relationship between Internet Search Volumes and Stock Price Changes: An Empirical Study on KOSDAQ Market. Journal of Intelligence and Information Systems, 22(2), 81-96. http://www.koreascience.or.kr/article/JAKO201620853199860.page
 
 ### Blog
 
