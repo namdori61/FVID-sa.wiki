@@ -2,23 +2,29 @@
 
 ### Paper
 
+0. (1826) Choi, H., & Varian, H. (2012). Predicting the present with Google Trends. Economic Record, 88, 2-9.
+
 1. (614) Preis, T., Moat, H. S., & Stanley, H. E. (2013). Quantifying trading behavior in financial markets using Google Trends. Scientific reports, 3, 1684. https://www.nature.com/articles/srep01684
 
-2. (222) Bank, M., Larch, M., & Peter, G. (2011). Google search volume and its influence on liquidity and returns of German stocks. Financial markets and portfolio management, 25(3), 239. https://link.springer.com/article/10.1007/s11408-011-0165-y
+2. (556) Goel, S., Hofman, J. M., Lahaie, S., Pennock, D. M., & Watts, D. J. (2010). Predicting consumer behavior with Web search. Proceedings of the National academy of sciences, 107(41), 17486-17490.
 
-3. (214) Joseph, K., Wintoki, M. B., & Zhang, Z. (2011). Forecasting abnormal stock returns and trading volume using investor sentiment: Evidence from online search. International Journal of Forecasting, 27(4), 1116-1127. https://www.sciencedirect.com/science/article/pii/S0169207011000021
+3. (222) Bank, M., Larch, M., & Peter, G. (2011). Google search volume and its influence on liquidity and returns of German stocks. Financial markets and portfolio management, 25(3), 239. https://link.springer.com/article/10.1007/s11408-011-0165-y
 
-4. (139) Curme, C., Preis, T., Stanley, H. E., & Moat, H. S. (2014). Quantifying the semantics of search behavior before stock market moves. Proceedings of the National Academy of Sciences, 111(32), 11600-11605. https://www.pnas.org/content/111/32/11600.short
+4. (214) Joseph, K., Wintoki, M. B., & Zhang, Z. (2011). Forecasting abnormal stock returns and trading volume using investor sentiment: Evidence from online search. International Journal of Forecasting, 27(4), 1116-1127. https://www.sciencedirect.com/science/article/pii/S0169207011000021
 
-5. (49) Bijl, L., Kringhaug, G., Molnár, P., & Sandvik, E. (2016). Google searches and stock returns. International Review of Financial Analysis, 45, 150-156. https://www.sciencedirect.com/science/article/pii/S105752191630045X
+5. (191) Bordino, I., Battiston, S., Caldarelli, G., Cristelli, M., Ukkonen, A., & Weber, I. (2012). Web search queries can predict stock market volumes. PloS one, 7(7), e40014.
 
-6. (20) Challet, D., & Ayed, A. B. H. (2013). Predicting financial markets with Google Trends and not so random keywords. arXiv preprint arXiv:1307.4643. https://arxiv.org/abs/1307.4643
+6. (139) Curme, C., Preis, T., Stanley, H. E., & Moat, H. S. (2014). Quantifying the semantics of search behavior before stock market moves. Proceedings of the National Academy of Sciences, 111(32), 11600-11605. https://www.pnas.org/content/111/32/11600.short
 
-7. (10) Kim, M., & Koo, P. (2013). A Study on Big Data Based Investment Strategy Using Internet Search Trends. Journal of the Korean Operations Research and Management Science Society, 38(4), 53-63. http://www.koreascience.or.kr/article/JAKO201301671904367.page
+7. (49) Bijl, L., Kringhaug, G., Molnár, P., & Sandvik, E. (2016). Google searches and stock returns. International Review of Financial Analysis, 45, 150-156. https://www.sciencedirect.com/science/article/pii/S105752191630045X
 
-8. (7) Koo, P., & Kim, M. (2015). A Study on the Relationship between Internet Search Trends and Company’s Stock Price and Trading Volume. Journal of Society for e-Business Studies, 20(2).
+8. (20) Challet, D., & Ayed, A. B. H. (2013). Predicting financial markets with Google Trends and not so random keywords. arXiv preprint arXiv:1307.4643. https://arxiv.org/abs/1307.4643
 
-9. (1) Jeon, S., Chung, Y., & Lee, D. (2016). The Relationship between Internet Search Volumes and Stock Price Changes: An Empirical Study on KOSDAQ Market. Journal of Intelligence and Information Systems, 22(2), 81-96. http://www.koreascience.or.kr/article/JAKO201620853199860.page
+9. (10) Kim, M., & Koo, P. (2013). A Study on Big Data Based Investment Strategy Using Internet Search Trends. Journal of the Korean Operations Research and Management Science Society, 38(4), 53-63. http://www.koreascience.or.kr/article/JAKO201301671904367.page
+
+10. (7) Koo, P., & Kim, M. (2015). A Study on the Relationship between Internet Search Trends and Company’s Stock Price and Trading Volume. Journal of Society for e-Business Studies, 20(2).
+
+11. (1) Jeon, S., Chung, Y., & Lee, D. (2016). The Relationship between Internet Search Volumes and Stock Price Changes: An Empirical Study on KOSDAQ Market. Journal of Intelligence and Information Systems, 22(2), 81-96. http://www.koreascience.or.kr/article/JAKO201620853199860.page
 
 ### Blog
 
