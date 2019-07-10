@@ -12,6 +12,9 @@ https://developers.naver.com/docs/datalab/search/
 
 ### 2. Naver 광고관리시스템 : 월 단위 검색어별 절대적 검색량
 https://naver.github.io/searchad-apidoc/#/tags/RelKwdStat
+
+https://github.com/naver/searchad-apidoc/tree/master/python-sample
+
 - Naver 광고관리시스템 키워드 도구 : Seed 키워드 기반, 연관 키워드 및 실적 제공
 - 한 번의 query 에서 최대 5개의 단어 가능
 - 최근 한 달간 절대적 검색량 PC/MO 구분하여 제공
