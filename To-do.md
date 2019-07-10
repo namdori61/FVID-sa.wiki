@@ -1,0 +1,7 @@
+## To do
+### 2019.07.11
+- auth, crawler 클래스 및 모듈화
+- Data flow 정의
+- Table schema 정리
+- Scheduler 구현
+- 연관검색어 & 자동완성 crawler 구현
