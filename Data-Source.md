@@ -1,4 +1,5 @@
-# Naver
+# Search keywords
+## Naver
 
 ### 1. Naver 검색어 트렌드 : 일 단위 검색어별 상대적 검색량
 https://developers.naver.com/docs/datalab/search/
@@ -40,7 +41,7 @@ https://github.com/naver/searchad-apidoc/tree/master/python-sample
 - 특정 검색어는 연관 키워드가 안나오는 경우도 있음
 - 최근 한달간 검색수 외에, 클릭수, 클릭율, 경쟁 정도 등 제공
 
-# Google
+## Google
 
 ### 1. Google Trend
 
@@ -50,3 +51,9 @@ https://github.com/naver/searchad-apidoc/tree/master/python-sample
 - Seed 키워드 기반, 위치/언어/검색 네트워크 (Google, 검색 파트너)/기간/필터 등 설정에 따라 연관 키워드 조회
 - Public API 제공 O : https://developers.google.com/adwords/api/docs/guides/targeting-idea-service
 - 키워드 관련, 월간 평균 검색량/경쟁정도/입찰가 정보 제공
+
+# Corporate data
+
+## Stock value
+
+### 1. 증권사
