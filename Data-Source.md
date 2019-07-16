@@ -1,3 +1,11 @@
+# Search Trend by Industry
+## Naver
+
+### 1. Naver 쇼핑 인사이트 : 산업별 Top 검색어
+https://datalab.naver.com/shoppingInsight/sCategory.naver
+- Query limitation : 일 1,000회 (계정 내의 클라이언트 당, 한 계정당 최대 클라이언트 수는 추가 확인 필요)
+- 산업별 상위 검색 키워드를 기반으로 관련 기업에 역으로 매핑
+
 # Search keywords
 ## Naver
 
