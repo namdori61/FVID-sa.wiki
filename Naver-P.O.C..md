@@ -24,10 +24,12 @@
 
 ## 2. Data
 
-### 2.1. Data Source
+### 2.1. Data Flow Scenario
+
+### 2.2. Data Source
 [Data Source](https://github.com/namdori61/FVID-sa/wiki/Data-Source)
 
-### 2.2. Feasibility Check
+### 2.3. Feasibility Check
 #### Query limitation
 - 일 1,000회
 - 한도 이상 필요시, 제휴 신청해야 함
