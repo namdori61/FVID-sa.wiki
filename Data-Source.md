@@ -1,16 +1,30 @@
-# Search Trend by Industry
+# Search Trend
 ## Naver
 
-### 1. Naver 쇼핑 인사이트 : 산업별 Top 검색어
+### 1. Naver 쇼핑 인사이트 : 산업별 쇼핑 Top 검색어
 https://datalab.naver.com/shoppingInsight/sCategory.naver
+- Public API 제공 O
 - Query limitation : 일 1,000회 (계정 내의 클라이언트 당, 한 계정당 최대 클라이언트 수는 추가 확인 필요)
 - 산업별 상위 검색 키워드를 기반으로 관련 기업에 역으로 매핑
+
+## Google
+
+## Youtube 검색어 트렌드
+https://trends.google.com/trends/explore
+- Public API 제공?
+- 특정 검색어에 대한 상대적 검색량 제공
+- 국가/기간(커스텀 가능)/카테고리(컨텐츠별)/유튜브 (외 웹/이미지/뉴스/구글 쇼핑 가능) 필터 제공
+- 특정 검색어 미선택시, 트렌드 확인 가능
+- 트렌드 검색 조건: Top, Rising
+  - Top: The most popular search queries. Scoring is on a relative scale where a value of 100 is the most commonly searched query, 50 is a query searched half as often as the most popular query, and so on.
+  - Rising: Queries with the biggest increase in search frequency since the last time period. Results marked "Breakout" had a tremendous increase, probably because these queries are new and had few (if any) prior searches.
 
 # Search keywords
 ## Naver
 
 ### 1. Naver 검색어 트렌드 : 일 단위 검색어별 상대적 검색량
 https://developers.naver.com/docs/datalab/search/
+- Public API 제공 O
 - Query limitation : 일 1,000회 (계정 내의 클라이언트 당, 한 계정당 최대 클라이언트 수는 추가 확인 필요)
 - 네이버 오픈API의 하루 사용량은 0시~1시에 초기화
 - 일별 데이터는 익일 8~10시간 후 결과에 반영
@@ -24,6 +38,7 @@ https://naver.github.io/searchad-apidoc/#/tags/RelKwdStat
 
 https://github.com/naver/searchad-apidoc/tree/master/python-sample
 
+- Public API 제공 O
 - Naver 광고관리시스템 키워드 도구 : Seed 키워드 기반, 연관 키워드 및 실적 제공
 - 한 번의 query 에서 최대 5개의 단어 가능
 - 최근 한 달간 절대적 검색량 PC/MO 구분하여 제공
