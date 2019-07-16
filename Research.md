@@ -1,5 +1,11 @@
 ## Idea
 
+#### 교수님
+- 각 산업별 상위 검색어를 기반으로 역으로 기업에 매핑
+
+#### 연구실
+- 건강 식품 관련 제품 기업이 매핑하기 용이함
+
 ## Paper Review
 
 **8. Koo, P., & Kim, M. (2015). A Study on the Relationship between Internet Search Trends and Company’s Stock Price and Trading Volume. Journal of Society for e-Business Studies, 20(2)**
