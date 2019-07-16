@@ -17,7 +17,7 @@ https://trends.google.com/trends/explore
 - 특정 검색어 미선택시, 트렌드 확인 가능
 - 트렌드 검색 조건: Top, Rising
   - Top: The most popular search queries. Scoring is on a relative scale where a value of 100 is the most commonly searched query, 50 is a query searched half as often as the most popular query, and so on.
-  - Rising: Queries with the biggest increase in search frequency since the last time period. Results marked "Breakout" had a tremendous increase, probably because these queries are new and had few (if any) prior searches.
+  - Rising: Queries with the biggest increase in search frequency since the last time period. Results marked "Breakout" had a tremendous increase (more than 5000%), probably because these queries are new and had few (if any) prior searches.
 
 # Search keywords
 ## Naver
