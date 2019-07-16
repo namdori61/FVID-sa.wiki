@@ -50,5 +50,14 @@
 
 ## Domain
 
+### Naver
+
 1. Naver, Daum 연관 검색어 원리: http://www.ezmeta.co.kr/page/?p=4084
-2. 검색엔진으로서의 유튜브 가치: http://bitly.kr/14K772
+
+### Google
+
+### Youtube
+
+1. 검색엔진으로서의 유튜브 가치(2018.03.15): http://bitly.kr/14K772
+2. 유튜브의 검색시장 잠식(2018.08.21): http://monthly.appstory.co.kr/tech10996
+3. 대세 미디어 유튜브(2018.03.07: http://newsjel.ly/archives/newsjelly-report/marketing-report/4566
