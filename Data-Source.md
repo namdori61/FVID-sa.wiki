@@ -62,6 +62,12 @@ https://github.com/naver/searchad-apidoc/tree/master/python-sample
 
 # Corporate data
 
+## Corporate list
+
+### 1. 증권거래소 (KRX)
+- KOSPI, KOSDAQ, KONEX
+- http://marketdata.krx.co.kr/mdi#document=040601
+
 ## Stock value
 
 ### 1. 증권사
