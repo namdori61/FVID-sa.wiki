@@ -12,6 +12,9 @@
   3. **Z세대 맞춤**: 1990년대 중반에서 2000년대 초반에 출생한 Z세대. Z세대가 전 세대와 갖는 가장 큰 차이점은 텍스트보다는 비디오, 동영상으로 정보를 접하는 데에 익숙하다는 점. Z세대의 66%는 무언가를 하는 방법을 찾기 위해 유튜브를 사용. (by 한국콘텐츠진흥원의 ‘미국 콘텐츠 산업동향’ 자료)
   4. **이용층 확대**: 40세에서 59세, 그리고 60세 이상의 연령층도 유튜브를 카카오톡, 네이버 다음으로 많이 이용 (by 닐슨코리아클릭의 ‘세대별 앱 이용패턴 결과’ 자료)
 
+#### Search query to vec?
+- 검색 엔진에서의 연관 검색어 등 기반 쿼리 임베딩?
+
 ## Paper Review
 
 **8. Koo, P., & Kim, M. (2015). A Study on the Relationship between Internet Search Trends and Company’s Stock Price and Trading Volume. Journal of Society for e-Business Studies, 20(2)**
