@@ -51,3 +51,4 @@
 ## Domain
 
 1. Naver, Daum 연관 검색어 원리: http://www.ezmeta.co.kr/page/?p=4084
+2. 검색엔진으로서의 유튜브 가치: http://bitly.kr/14K772
