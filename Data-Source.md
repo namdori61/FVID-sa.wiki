@@ -11,8 +11,7 @@ https://datalab.naver.com/shoppingInsight/sCategory.naver
 
 ## Youtube 검색어 트렌드
 https://trends.google.com/trends/explore
-https://support.google.com/trends/answer/4365538?hl=en
-- Public API 제공 X (csv파일 파싱 필요)
+- Public API 제공 X (csv파일 파싱 필요, https://support.google.com/trends/answer/4365538?hl=en)
 - 특정 검색어에 대한 상대적 검색량 제공
 - 국가/기간(커스텀 가능)/카테고리(컨텐츠별)/유튜브 (외 웹/이미지/뉴스/구글 쇼핑 가능) 필터 제공
 - 특정 검색어 미선택시, 트렌드 확인 가능
