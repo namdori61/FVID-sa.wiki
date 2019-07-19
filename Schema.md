@@ -26,6 +26,7 @@ DB Table Schema를 정리하는 페이지
 ## 2. Search Trend
 
 ### 2.1. keyword_trend
+- Naver의 검색 조건 (기기, 성별, 연령)이 고려되지 않은 데이터 (타 매체 제공 수준에 맞추기 위하여)
 
 |Column|Data Type|Description|
 |:---:|:---:|:---|
@@ -34,6 +35,8 @@ DB Table Schema를 정리하는 페이지
 |device|varchar|기기|
 |keyword|varchar|검색어|
 |query|float|검색량|
+
+### 2.1.2. naver_keyword_trend
 
 |Column|Data Type|Description|
 |:---:|:---:|:---|
