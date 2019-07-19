@@ -39,5 +39,6 @@
 
 ### 3.1. User Scenario
 <img width="773" alt="Screen Shot 2019-07-19 at 2 53 50 PM" src="https://user-images.githubusercontent.com/20228736/61512494-1ee7b100-aa35-11e9-94b6-704304b39fd8.png">
+- 브랜드와 기업의 매핑 방안 고려 필요
 
 ### 3.3. Analysis logic
