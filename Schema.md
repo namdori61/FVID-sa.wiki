@@ -1,8 +1,39 @@
 DB Table Schema를 정리하는 페이지
 
-## 1. Keyword Search Volume
+## 1. Corporate Data
 
-### 1.1. Naver
+### 1.1. corporate_value
+
+|Column|Data Type|Description|
+|:---:|:---:|:---|
+|date|varchar|Date(yyyymmdd type)|
+|company_id|varchar|회사 id|
+|company|varchar|회사명|
+|market_cap|float|일별 시가총액|
+|stock_price|float|일별 종가|
+|yield|float|일별 수익률|
+
+### 1.2. corporate_information
+
+|Column|Data Type|Description|
+|:---:|:---:|:---|
+|date|varchar|Date(yyyymmdd type)|
+|company_id|varchar|회사 id|
+|company|varchar|회사명|
+|brand|varchar|브랜드|
+|keyword|varchar|검색어|
+
+## 2. Search Trend
+
+### 2.1. keyword_trend
+
+|Column|Data Type|Description|
+|:---:|:---:|:---|
+|date|varchar|Date(yyyymmdd type)|
+|source|varchar|매체|
+|device|varchar|기기|
+|keyword|varchar|검색어|
+|query|float|검색량|
 
 |Column|Data Type|Description|
 |:---:|:---:|:---|
@@ -11,9 +42,9 @@ DB Table Schema를 정리하는 페이지
 |gender|varchar|검색 사용자의 성별에 따른 조건입니다. 설정 안 함: 모든 성별 / m: 남성 / f: 여성|
 |age|varchar|검색 사용자의 연령에 따른 조건입니다. 설정 안 함: 모든 연령 / 1: 0∼12세 / 2: 13∼18세 / 3: 19∼24세 / 4: 25∼29세 / 5: 30∼34세 / 6: 35∼39세 / 7: 40∼44세 / 8: 45∼49세 / 9: 50∼54세 / 10: 55∼59세 / 11: 60세 이상|
 
-## 2. Keyword Set
+### 2.2. Keyword Stats
 
-### 2.1. Naver
+#### 2.2.1. naver_keyword_stats
 
 |Column|Data Type|Description|
 |:---:|:---:|:---|
@@ -27,7 +58,7 @@ DB Table Schema를 정리하는 페이지
 |plAvgDepth|int|Average depth of PC ad in recent 4 weeks. With no data, you get 0.|
 |compIdx|int|A competitiveness index based on PC ad. low: low competitiveness, mid: middle competitiveness, high: high competitiveness|
 
-### 2.2. Google
+#### 2.2.2. google_keyword_stats
 |Column|Data Type|Description|
 |:---:|:---:|:---|
 |keyword|varchar||
