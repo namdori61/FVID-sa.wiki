@@ -24,12 +24,10 @@
 
 ## 2. Data
 
-### 2.1. Data Flow Scenario
-
-### 2.2. Data Source
+### 2.1. Data Flow Scenario & Source
 [Data Source](https://github.com/namdori61/FVID-sa/wiki/Data-Source)
 
-### 2.3. Feasibility Check
+### 2.2. Feasibility Check
 #### Query limitation
 - 일 1,000회
 - 한도 이상 필요시, 제휴 신청해야 함
@@ -39,6 +37,7 @@
 
 ### 3.1. User Scenario
 <img width="773" alt="Screen Shot 2019-07-19 at 2 53 50 PM" src="https://user-images.githubusercontent.com/20228736/61512494-1ee7b100-aa35-11e9-94b6-704304b39fd8.png">
+
 - 브랜드와 기업의 매핑 방안 고려 필요
 
 ### 3.3. Analysis logic
