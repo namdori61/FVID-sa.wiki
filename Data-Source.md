@@ -1,3 +1,6 @@
+### Data Flow
+<img width="697" alt="Screen Shot 2019-07-19 at 3 18 12 PM" src="https://user-images.githubusercontent.com/20228736/61513556-750a2380-aa38-11e9-9939-a110c778213e.png">
+
 # Search Trend
 ## Naver
 
