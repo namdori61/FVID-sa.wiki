@@ -35,6 +35,7 @@ https://developers.naver.com/docs/datalab/search/
 - 2016년 1월 이후 조회 가능
 - 한 번의 query 에서 최대 5개의 단어 트렌드 조회 가능
 - 타겟 분류 가능 : PC/Mo, M/F, Age(11 bins). 추후 타겟별 추이로 세분화 검토
+- 제공 Data format 예시 : {'startDate': '2019-07-06', 'endDate': '2019-07-08', 'timeUnit': 'date', 'results': [{'title': '이니스프리', 'keywords': ['이니스프리'], 'data': [{'period': '2019-07-06', 'ratio': 91.81904}, {'period': '2019-07-07', 'ratio': 95.96295}, {'period': '2019-07-08', 'ratio': 100}]}]}
 
 ### 2. Naver 광고관리시스템 : 월 단위 검색어별 절대적 검색량
 https://naver.github.io/searchad-apidoc/#/tags/RelKwdStat
@@ -45,6 +46,7 @@ https://github.com/naver/searchad-apidoc/tree/master/python-sample
 - Naver 광고관리시스템 키워드 도구 : Seed 키워드 기반, 연관 키워드 및 실적 제공
 - 한 번의 query 에서 최대 5개의 단어 가능
 - 최근 한 달간 절대적 검색량 PC/MO 구분하여 제공
+- 제공 Data format 예시 :[{'relKeyword': '싼화장품', 'monthlyPcQcCnt': 10, 'monthlyMobileQcCnt': 50, 'monthlyAvePcClkCnt': 0.1, 'monthlyAveMobileClkCnt': 1.7, 'monthlyAvePcCtr': 0.46, 'monthlyAveMobileCtr': 3.09, 'plAvgDepth': 15, 'compIdx': '높음'}, ...]
 
 ### 3. Keyword Set Generation
 #### 3.1. Naver 연관 키워드 기반 확장
