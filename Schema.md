@@ -8,6 +8,7 @@ DB Table Schema를 정리하는 페이지
 |:---:|:---:|:---|
 |date|varchar|Date(yyyymmdd type)|
 |company_id|varchar|회사 id|
+|ticker_code|varchar|회사 종목 코드|
 |company|varchar|회사명|
 |market_cap|float|일별 시가총액|
 |stock_price|float|일별 종가|
