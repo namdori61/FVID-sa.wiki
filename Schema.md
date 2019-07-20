@@ -2,7 +2,7 @@ DB Table Schema를 정리하는 페이지
 
 ## 1. Corporate Data
 
-### 1.1. corporate_value
+### 1.1. company_value
 
 |Column|Data Type|Description|
 |:---:|:---:|:---|
@@ -14,7 +14,7 @@ DB Table Schema를 정리하는 페이지
 |stock_price|float|일별 종가|
 |yield|float|일별 수익률|
 
-### 1.2. corporate_information
+### 1.2. company_keywordset
 
 |Column|Data Type|Description|
 |:---:|:---:|:---|
