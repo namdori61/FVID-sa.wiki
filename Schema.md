@@ -14,7 +14,7 @@ DB Table Schema를 정리하는 페이지
 |stock_price|float|일별 종가|
 |yield|float|일별 수익률|
 
-### 1.2. company_keywordset
+### 1.2. company_keyword_set
 
 |Column|Data Type|Description|
 |:---:|:---:|:---|
