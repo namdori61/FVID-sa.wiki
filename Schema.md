@@ -33,7 +33,6 @@ DB Table Schema를 정리하는 페이지
 |:---:|:---:|:---|
 |date|varchar|Date(yyyymmdd type)|
 |source|varchar|매체|
-|device|varchar|기기|
 |keyword|varchar|검색어|
 |query|float|검색량|
 
