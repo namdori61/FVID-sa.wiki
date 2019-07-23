@@ -31,4 +31,14 @@
   - 단점
     - 형식이 고정됨 (제공 데이터 형식 바뀌면, 새로운 테이블 생성 등 별도 처리 필요)
     - 데이터 저장시 전처리 필요
-  
+
+#### 2. airflow (scheduler)에서 각 task당 데이터 의존성이 있을 때, 어떻게 처리할지.
+- 현재 데이터 플로우는, 검색엔진에서 데이터를 가져오고 그 데이터를 정제하고 db에 넣는 여러 단계로 구성되어 있음
+- 따라서 이전 단계의 태스크의 데이터에 대하여 의존적임
+- airflow에서 공식적으로 태스크 간 데이터 전달을 지원하는거 같지만 (xCom), 대량의 데이터 전달은 아닌거 같음
+  - https://stackoverflow.com/questions/42762087/airflow-and-data-transfer-between-operators
+  - http://airflow.apache.org/concepts.html#xcoms
+- 따라서 고려할 수 있는 옵션은 각 태스크의 데이터를 별도 file storage (google cloud storage)에 저장하고, 다음 단계에서 로드해서 사용
+  - 이 옵션은 추가적인 file storage 비용이 발생
+  - 또한 새로운 인프라 세팅이 필요함
+- 계속 고민중임...
