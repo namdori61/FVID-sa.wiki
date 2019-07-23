@@ -52,7 +52,15 @@
 
 ### Data Source
 
-1. Naver Ad Api: https://developers.naver.com/docs/datalab/search/
+1. Naver Data lab API: https://developers.naver.com/docs/datalab/search/
+
+2. Naver Ad Management System API:
+- http://naver.github.io/searchad-apidoc/#/tags/RelKwdStat
+- https://github.com/naver/searchad-apidoc/tree/master/python-sample
+
+3. Google Keyword Planner API: https://developers.google.com/adwords/api/docs/guides/targeting-idea-service
+
+4. Google Trend (Youtube): https://support.google.com/trends/answer/4365538?hl=en
 
 ### Crawler
 
