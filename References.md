@@ -32,11 +32,29 @@
 
 2. Using Google Trends as an Investing Tool: https://medium.com/datadriveninvestor/using-google-trends-as-an-investing-tool-bd66d27d6c38
 
-## Data Source
+## Infra
+
+### Infra setting
+
+1. How To Install Python 3 and Set Up a Programming Environment on Ubuntu 18.04 : https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-programming-environment-on-ubuntu-18-04-quickstart
+
+2. How to set up PostgreSQL on Compute Engine: https://cloud.google.com/community/tutorials/setting-up-postgres
+
+3. Compute Engine에서 psql 클라이언트 연결: https://cloud.google.com/sql/docs/postgres/connect-compute-engine
+
+4. Using Google Cloud SQL with Compute Engine: https://www.youtube.com/watch?v=qkqnNVk9jEU
+
+5. 파이썬에서 설정값 관리하기: https://mingrammer.com/ways-to-manage-the-configuration-in-python/
+
+## DB
+
+1. Python Select Data from PostgreSQL Database Table: https://pynative.com/python-postgresql-select-data-from-table/
+
+### Data Source
 
 1. Naver Ad Api: https://developers.naver.com/docs/datalab/search/
 
-## Crawler
+### Crawler
 
 1. Naver Ad API: https://github.com/naver/searchad-apidoc
 
@@ -47,6 +65,12 @@
 4. 잔재미 코딩: https://www.fun-coding.org/daveblog.html
 
 5. 웹 스크래핑하면서 차단 방지하는 방법: https://advenoh.tistory.com/3
+
+### Scheduler (airflow)
+
+1. 우분투(Ubuntu)에 아파치 에어플로우 (Apache Airflow) 설치: https://jungwoon.github.io/airflow/2019/02/26/Airflow/
+
+2. Apache Airflow - Workflow 관리 도구(1): https://zzsza.github.io/data/2018/01/04/airflow-1/
 
 ## Domain
 
