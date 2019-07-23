@@ -46,7 +46,7 @@
 
 5. 파이썬에서 설정값 관리하기: https://mingrammer.com/ways-to-manage-the-configuration-in-python/
 
-## DB
+### DB
 
 1. Python Select Data from PostgreSQL Database Table: https://pynative.com/python-postgresql-select-data-from-table/
 
