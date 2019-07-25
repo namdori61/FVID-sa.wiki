@@ -5,7 +5,7 @@
 - 네이버 쇼핑에서 상위 검색어 관련 브랜드 추출
 - 브랜드와 관련 기업 매핑 (?)
   - 대안: 제품과 기업 매핑
-  - 
+  - <img width="745" alt="Screen Shot 2019-07-25 at 4 10 11 PM" src="https://user-images.githubusercontent.com/20228736/61853494-fceba400-aef6-11e9-9f4e-b53e92b15d6d.png">
 
 
 #### 신규 채널 확장: Youtube
