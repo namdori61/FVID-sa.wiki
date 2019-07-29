@@ -10,9 +10,10 @@ DB Table Schema를 정리하는 페이지
 |company_code|varchar|회사 종목 코드|
 |market|varchar|거래 시장|
 |company|varchar|회사명|
-|market_cap|float|일별 시가총액|
-|stock_price|float|일별 종가|
-|delta|float|전일 대비|
+|close|float|종가|
+|open|float|시가|
+|high|float|고가|
+|low|float|저가|
 
 ### 1.2. company_keyword_set
 
