@@ -6,11 +6,22 @@
   - 일단 비용 측면에서는 비효율적임
   - 그러나 해당 데이터 소스가 우리나라 검색량의 70% 이상을 차지하는 네이버라 수집할 가치가 있다고 생각함
   - 또한, poc 단계에서 몇개의 샘플을 분석하여 해당 데이터가 가치가 있는지 판단할 수 있음
-  - 아직 어떻게 활용할지 완벽히 고려가 되지 않았으므로, 일단 수집하는 것으로 결정
+  - **Solution: 아직 어떻게 활용할지 완벽히 고려가 되지 않았으므로, 일단 수집하는 것으로 결정**
 
 ## Domain
 
 ### Search Trend
+
+#### 1. 네이버 인기 검색어 (네이버 데이터랩 카테고리별 쇼핑 인사인트 기반)에서 검색어와 그 검색어가 연관된 기업 매핑을 어떻게 할지
+- 매핑 구조를 다음과 같다고 볼 수 있음 (검색어 - 관련 상품 - 브랜드 - 기업)
+- 특정 검색어를 네이버에서 검색하면, naver 쇼핑을 통해서 관련 상품과 브랜드를 어느정도 매핑할 수 있음
+- 그러나 특정 브랜드에서 기업을 매핑하는 것은 쉽지 않음
+- 대안을 생각해보면,
+  - 사업보고서에서 제품-기업 매핑 가능한지 (검색어와 제품 매핑은 기존 naver 쇼핑 참고)
+  - naver 쇼핑에서 카테고리 정보를 해당 제품의 산업 분류로 고려하여, 주식 종목 정보의 기업 산업 분류와 매핑 (기업 리스트 확보)
+  - 위 접근법의 한계점은 검색어 마다 관련된 모든 기업 매핑 테이블을 추론해야함 (연산량 크고, 비효율적임) 또한 모든 경우가 가능한지 알기 어려움
+- 참고
+  - 코스피,코스닥 업종분류 리스트: http://blog.naver.com/PostView.nhn?blogId=clean820818&logNo=221300200224&categoryNo=183&parentCategoryNo=0&viewDate=&currentPage=1&postListTopCurrentPage=1&from=search&userTopListOpen=true&userTopListCount=30&userTopListManageOpen=false&userTopListCurrentPage=1
 
 ### Finance
 
@@ -22,7 +33,7 @@
   - 데이터 소스에서 제공하는 데이터 형식이 바뀔 수 있으나, 빈도 매우 낮음
   - 기업이 아닌 학생 입장에서 비용은 가장 큰 고려사항임
   - 추후 분석에 활용할 수 있는 데이터는 최대한 raw 데이터 형태로 테이블에 저장
-- **RDB 활용하기로 일단 결정 (2019.07.19)**
+- **Solution: RDB 활용하기로 일단 결정 (2019.07.19)**
 - File storage
   - 장점
     - 편리함 (바로 파일로 저장)
@@ -47,11 +58,11 @@
 - 따라서 고려할 수 있는 옵션은 각 태스크의 데이터를 별도 file storage (google cloud storage)에 저장하고, 다음 단계에서 로드해서 사용
   - 이 옵션은 추가적인 file storage 비용이 발생
   - 또한 새로운 인프라 세팅이 필요함
-- 계속 고민중임...
+- **Solution: 계속 고민중임...**
 
 #### 3. timezone 설정 문제
 - 프로그래밍 및 컴퓨터의 기준 시각은 UTC 임
 - 따라서 사람이 익숙한 (내가 이해하기 편한), 그리고 그에 따라 크롤링 및 데이터 처리 등이 이루어지기 위해서는 한국시각 (UTC +9)로 변환이 필요함
-- datetime.now()는 naive함, 명시적인 timezone 설정이 필요! utc.localize(datetime.utcnow()).astimezone(timezone('Asia/Seoul')
+- **Solution: datetime.now()는 naive함, 명시적인 timezone 설정이 필요! utc.localize(datetime.utcnow()).astimezone(timezone('Asia/Seoul')**
 - infra 중에서 영향을 받는 모듈 : crawler
 - 참고: https://spoqa.github.io/2019/02/15/python-timezone.html
