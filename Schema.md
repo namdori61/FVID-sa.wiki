@@ -7,7 +7,6 @@ DB Table Schema를 정리하는 페이지
 |Column|Data Type|Description|
 |:---:|:---:|:---|
 |date|varchar|Date(yyyymmdd type)|
-|company_id|varchar|회사 id|
 |company_code|varchar|회사 종목 코드|
 |market|varchar|거래 시장|
 |company|varchar|회사명|
@@ -20,7 +19,6 @@ DB Table Schema를 정리하는 페이지
 |Column|Data Type|Description|
 |:---:|:---:|:---|
 |date|varchar|Date(yyyymmdd type)|
-|company_id|varchar|회사 id|
 |company|varchar|회사명|
 |brand|varchar|브랜드|
 |keyword|varchar|검색어|
