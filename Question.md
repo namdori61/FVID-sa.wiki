@@ -10,6 +10,12 @@
 
 ## Domain
 
+### Search Trend
+
+### Finance
+
+#### 1. 주식 시장 특성에 따른 주말 처리
+
 ## Infra
 #### 1. 외부에서 raw data를 가져올 때, File storage vs. RDB
 - 일반적인 장단점 비교 및 본 프로젝트에서의 우선순위로 결정 필요
@@ -42,3 +48,9 @@
   - 이 옵션은 추가적인 file storage 비용이 발생
   - 또한 새로운 인프라 세팅이 필요함
 - 계속 고민중임...
+
+#### 3. timezone 설정 문제
+- 프로그래밍 및 컴퓨터의 기준 시각은 UTC 임
+- 따라서 사람이 익숙한 (내가 이해하기 편한), 그리고 그에 따라 크롤링 및 데이터 처리 등이 이루어지기 위해서는 한국시각 (UTC +9)로 변환이 필요함
+- datetime.now()는 naive함, 명시적인 timezone 설정이 필요! utc.localize(datetime.utcnow()).astimezone(timezone('Asia/Seoul')
+- 참고: https://spoqa.github.io/2019/02/15/python-timezone.html
