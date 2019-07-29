@@ -53,4 +53,5 @@
 - 프로그래밍 및 컴퓨터의 기준 시각은 UTC 임
 - 따라서 사람이 익숙한 (내가 이해하기 편한), 그리고 그에 따라 크롤링 및 데이터 처리 등이 이루어지기 위해서는 한국시각 (UTC +9)로 변환이 필요함
 - datetime.now()는 naive함, 명시적인 timezone 설정이 필요! utc.localize(datetime.utcnow()).astimezone(timezone('Asia/Seoul')
+- infra 중에서 영향을 받는 모듈 : crawler
 - 참고: https://spoqa.github.io/2019/02/15/python-timezone.html
