@@ -2,7 +2,7 @@ DB Table Schema를 정리하는 페이지
 
 ## 1. Corporate Data
 
-### 1.1. company_info (meta table)
+### 1.1. company_meta
 |Column|Data Type|Description|
 |:---:|:---:|:---|
 |company_code|varchar|회사 종목 코드|
