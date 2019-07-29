@@ -2,7 +2,15 @@ DB Table Schema를 정리하는 페이지
 
 ## 1. Corporate Data
 
-### 1.1. company_value
+### 1.1. company_info (meta table)
+|Column|Data Type|Description|
+|:---:|:---:|:---|
+|company_code|varchar|회사 종목 코드|
+|market|varchar|거래 시장|
+|company|varchar|회사명|
+|industry|varchar|업종 (한국 거래소 기준)|
+
+### 1.2. company_value
 
 |Column|Data Type|Description|
 |:---:|:---:|:---|
@@ -16,7 +24,7 @@ DB Table Schema를 정리하는 페이지
 |low|float|저가|
 |volume|float|거래량|
 
-### 1.2. company_keyword_set
+### 1.3. company_keyword_set
 
 |Column|Data Type|Description|
 |:---:|:---:|:---|
