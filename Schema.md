@@ -14,6 +14,7 @@ DB Table Schema를 정리하는 페이지
 |open|float|시가|
 |high|float|고가|
 |low|float|저가|
+|volume|float|거래량|
 
 ### 1.2. company_keyword_set
 
