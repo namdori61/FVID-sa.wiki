@@ -12,7 +12,7 @@ DB Table Schema를 정리하는 페이지
 |company|varchar|회사명|
 |market_cap|float|일별 시가총액|
 |stock_price|float|일별 종가|
-|yield|float|일별 수익률|
+|delta|float|전일 대비|
 
 ### 1.2. company_keyword_set
 
