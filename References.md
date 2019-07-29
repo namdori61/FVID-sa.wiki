@@ -46,6 +46,8 @@
 
 5. 파이썬에서 설정값 관리하기: https://mingrammer.com/ways-to-manage-the-configuration-in-python/
 
+6. timezone 설정: https://spoqa.github.io/2019/02/15/python-timezone.html
+
 ### DB
 
 1. Python Select Data from PostgreSQL Database Table: https://pynative.com/python-postgresql-select-data-from-table/
@@ -74,11 +76,35 @@
 
 5. 웹 스크래핑하면서 차단 방지하는 방법: https://advenoh.tistory.com/3
 
-### Scheduler (airflow)
+### Scheduler (~~airflow~~ celery & redis & supervisor)
 
-1. 우분투(Ubuntu)에 아파치 에어플로우 (Apache Airflow) 설치: https://jungwoon.github.io/airflow/2019/02/26/Airflow/
+~~1. 우분투(Ubuntu)에 아파치 에어플로우 (Apache Airflow) 설치: https://jungwoon.github.io/airflow/2019/02/26/Airflow/~~
 
-2. Apache Airflow - Workflow 관리 도구(1): https://zzsza.github.io/data/2018/01/04/airflow-1/
+~~2. Apache Airflow - Workflow 관리 도구(1): https://zzsza.github.io/data/2018/01/04/airflow-1/~~
+
+**set up**
+
+1. 혼자서 만드는 가상화폐 자동거래 시스템 - schedule job: https://wikidocs.net/11842
+
+2. Celery beat을 사용하여 백그라운드 작업 스케쥴링하기: https://m.blog.naver.com/c_ist82/220777624611
+
+**management with supervisor (daemon process)**
+
+3. Celery Scheduler (Part 2): Managing Celery with Supervisor: https://medium.com/@channeng/celery-scheduler-part-2-managing-celery-with-supervisor-2a0c6e7f7a6e
+
+4. 10분만에 익히는 supervisor 설치와 사용법: https://devlog.jwgo.kr/2016/11/07/how-to-use-supervisor-in-one-minute/
+
+5. How to keep Celery running with supervisor: https://thomassileo.name/blog/2012/08/20/how-to-keep-celery-running-with-supervisor/
+
+6. Supervisor. 프로세스 관리, 로그 확인: http://blog.kichul.co.kr/2017/04/10/2017-04-10-supervisor-python/
+
+**dealing with error**
+
+7. redis - kill redis-server in google cloud platform
+: https://stackoverflow.com/questions/51381035/redis-kill-redis-server-in-google-cloud-platform
+
+8. Celerybeat schedule executing task multiple times?
+: https://stackoverflow.com/questions/25597898/celerybeat-schedule-executing-task-multiple-times
 
 ## Domain
 
@@ -93,3 +119,9 @@
 1. 검색엔진으로서의 유튜브 가치(2018.03.15): http://bitly.kr/14K772
 2. 유튜브의 검색시장 잠식(2018.08.21): http://monthly.appstory.co.kr/tech10996
 3. 대세 미디어 유튜브(2018.03.07: http://newsjel.ly/archives/newsjelly-report/marketing-report/4566
+
+## Analysis
+
+### Ploting
+
+1. plotly documentation for python: https://plot.ly/python/
