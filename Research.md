@@ -7,6 +7,7 @@
   - 대안: 제품과 기업 매핑 (네이버 쇼핑에서 산업군 추출 및 코스닥/코스피 산업군에서 검색 및 매핑?)
   - <img width="745" alt="Screen Shot 2019-07-25 at 4 10 11 PM" src="https://user-images.githubusercontent.com/20228736/61853494-fceba400-aef6-11e9-9f4e-b53e92b15d6d.png">
   - <img width="710" alt="Screen Shot 2019-07-31 at 1 55 06 PM" src="https://user-images.githubusercontent.com/20228736/62184861-e338d980-b39a-11e9-97b0-a9b1a35c40f8.png">
+  - <img width="652" alt="Screen Shot 2019-07-31 at 10 15 12 PM" src="https://user-images.githubusercontent.com/20228736/62215135-5402e480-b3e1-11e9-8f80-6f4f2c13b086.png">
 
 
 #### 신규 채널 확장: Youtube
