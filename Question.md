@@ -64,7 +64,7 @@
 - 따라서 고려할 수 있는 옵션은 각 태스크의 데이터를 별도 file storage (google cloud storage)에 저장하고, 다음 단계에서 로드해서 사용
   - 이 옵션은 추가적인 file storage 비용이 발생
   - 또한 새로운 인프라 세팅이 필요함
-- **Solution: 계속 고민중임...**
+- **Solution: 각각 따로 구현해야함. +  airflow 오류로 인하여 redis + celery 조합으로 스케쥴러 변경**
 
 #### 3. timezone 설정 문제
 - 프로그래밍 및 컴퓨터의 기준 시각은 UTC 임
